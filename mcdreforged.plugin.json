@@ -9,7 +9,7 @@
 	"author": [
 		"meng_877"
 	],
-	"link": "",
+	"link": "https://github.com/meng877/server_switcher",
 	"dependencies": {
 		"mcdreforged": ">=2.1.2"
 	},

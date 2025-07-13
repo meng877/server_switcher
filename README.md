@@ -28,3 +28,6 @@
 ## 配置文件选项说明
 
 配置文件为 `config/ServerSwitcher.json`。它会在第一次运行时自动生成
+
+## 感谢 [QuickBackupM](https://github.com/TISUnion/QuickBackupM) 提供灵感以及代码参考
+

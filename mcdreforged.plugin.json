@@ -3,8 +3,8 @@
 	"version": "1.0.0",
 	"name": "Server Switcher",
 	"description": {
-		"en_us": "A plugin for quickly switching server versions in creative server",
-		"zh_cn": "用于快速切换服务端实现创造服多版本切换"
+		"en_us": "Switch between server softwares in single MCDR instance.",
+		"zh_cn": "在单个 MCDR 实例中切换服务器。"
 	},
 	"author": [
 		"meng_877"
